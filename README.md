@@ -1,16 +1,29 @@
-# safestay
+GitHub: https://github.com/vigneshs1711
 
-A new Flutter project.
+Step 1: Enable Unknown Sources
+Before installing:
+Go to Settings → Security
+Enable Install Unknown Apps
+Allow permission for your browser or file manager
 
-## Getting Started
+Step 2: Install the APK
+Open your Downloads folder
+Tap on the downloaded SafeStay APK file
+Click Install
 
-This project is a starting point for a Flutter application.
+Step 3: Open the App
+Tap Open after installation
 
-A few resources to get you started if this is your first Flutter project:
+The app may request the following permissions:
+Location (for nearby rentals & maps)
+Phone/SMS (for contacting owner)
+Internet (for fetching data)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Troubleshooting
+If App is not installing then ensure Unknown Sources is enabled
+Check if APK is fully downloaded
+If App is not opening Then Restart your phone and Reinstall the APK
+If Location is not working Then Enable GPS / Location Services
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+This app is built using Flutter
+Works best on Android 7.0+
